@@ -16,7 +16,8 @@ https://vimeo.com/1144376770 (20 pcs Col.)
 
 https://github.com/Zenieverse/OwnWorkAI
 
-<img width="1414" height="2000" alt="To2Urs" src="https://github.com/user-attachments/assets/b39f79b2-905b-4c50-8f8c-0c95b3f815a4" />
+<img width="1414" height="2000" alt="To2Urs" src="https://github.com/user-attachments/assets/e680ca98-14b0-4501-a965-5a4802dfb5a0" />
+
 
 
 <img width="2000" height="2000" alt="MyOxytocin" src="https://github.com/user-attachments/assets/4c01c638-113f-46d0-8e98-999f2248d1d4" />
