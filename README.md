@@ -38,7 +38,7 @@ Great Gratitudes towards my Fam, the Drs, esp. Dr. T, my loved ones - wherever y
 
 
 1. Kindness is in some families' blueblood.
-2. True stories: our Grandma got help from the Mother Dr; our Mom received the help from the Mother and Daughter Drs; I myself have been helping out by the Daughter Dr., ...
+2. True stories: our Grandma got help from the Mother Dr; our Mom received the help from the Mother and Daughter Drs; I myself have been receiving the help out by the Daughter Dr., ...
 3. Our Grandma was welcome by God amid mild Covid19 2022, not because of the harsh C19
 
 <img width="1240" height="1748" alt="IMG_1966" src="https://github.com/user-attachments/assets/07e6c4e6-2817-435e-a143-3928894d9c56" />
