@@ -16,7 +16,8 @@ https://vimeo.com/1144376770 (20 pcs Col.)
 
 https://github.com/Zenieverse/OwnWorkAI
 
-<img width="1414" height="2000" alt="To2Urs" src="https://github.com/user-attachments/assets/e680ca98-14b0-4501-a965-5a4802dfb5a0" />
+<img width="1414" height="2000" alt="To2Urs" src="https://github.com/user-attachments/assets/4188cd65-4f6f-4998-a40e-59adbdb7aa3e" />
+
 
 
 
